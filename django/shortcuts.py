@@ -102,8 +102,7 @@ def get_object_or_404(klass, *args, **kwargs):
         raise Http404(
             # Translators: %s is the name of a model, e.g. "No City matches the
             # given query."
-            _("No %s matches the given query.")
-            % queryset.model._meta.object_name
+            _("No %s matches the given query.") % queryset.model._meta.object_name
         )
 
 
@@ -209,3 +208,7 @@ def resolve_url(to, *args, **kwargs):
 
     # Finally, fall back and assume it's a URL
     return to
+
+
+def make_toast():
+    return "toast"
